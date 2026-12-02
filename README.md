@@ -175,6 +175,17 @@ docs/        Northwind's rules (made up for this exercise)
 server.js    MCP server and LLM harness
 logger.js    saves each check
 api.js       serves the log to the UI
+
+
+---
+
+## Project Demo Video
+
+Watch the complete demonstration of Recon:
+
+[▶ Watch Recon Project Demo](https://drive.google.com/file/d/1VnbdCOX33XR1qf7SljcQUmz-vuqFzXj0/view?usp=sharing)
+
+
 test.js      the Maya demo as a small MCP client
 ui/          React screen
 ```
